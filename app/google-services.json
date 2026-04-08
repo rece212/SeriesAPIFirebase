@@ -1,0 +1,125 @@
+{
+  "project_info": {
+    "project_number": "14659804210",
+    "firebase_url": "https://bcad3-reecew-2026-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "bcad3-reecew-2026",
+    "storage_bucket": "bcad3-reecew-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14659804210:android:8fe5b62c861c551a25302b",
+        "android_client_info": {
+          "package_name": "com.example.firebasebasics2026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14659804210:android:41ab35abb156610b25302b",
+        "android_client_info": {
+          "package_name": "com.example.firebaseobjects2026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14659804210:android:4ddc50484d394aea25302b",
+        "android_client_info": {
+          "package_name": "com.example.firebaseseries"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14659804210:android:a5de2327de22858225302b",
+        "android_client_info": {
+          "package_name": "com.example.firebaseseriespart1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14659804210:android:b816eea6b6f996ff25302b",
+        "android_client_info": {
+          "package_name": "com.example.fragfirebaseseries"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14659804210:android:6e2408d5c9be8cb925302b",
+        "android_client_info": {
+          "package_name": "com.example.seriesapifirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
